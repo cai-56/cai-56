@@ -4,8 +4,7 @@
 
 ## 获奖经历
 
-- **2026 腾讯犀牛鸟开源人才培养计划**｜两项 Hy3 开源实战任务获奖，分别是 [智能体轨迹复盘工具 ReplayLab](https://github.com/Tencent-Hunyuan/Hy3/issues/4#issuecomment-5190479547) 和 [API 快速入门与示例](https://github.com/Tencent-Hunyuan/Hy3/issues/1#issuecomment-5190464842)。
-- 研究生期间获合肥工业大学二等奖学金。本科期间多次获校一等奖学金，并在大学生数学竞赛和英语竞赛中获省级奖项。
+在 **2026 腾讯犀牛鸟开源人才培养计划** 中，我提交的 [智能体轨迹复盘工具 ReplayLab](https://github.com/Tencent-Hunyuan/Hy3/issues/4#issuecomment-5190479547) 和 [API 快速入门与示例](https://github.com/Tencent-Hunyuan/Hy3/issues/1#issuecomment-5190464842) 均获 Hy3 开源实战奖励。
 
 ## Agent 失败后，什么时候值得重试？
 
